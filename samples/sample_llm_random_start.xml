@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<review id=":sample::001"
+        submission="901"
+        title="A Sample Submission on Privacy Preserving ML"
+        authors="(anonymous)"
+        pc_member="Test Reviewer">
+<field id="779368" name="Overall evaluation">
+  <text required="required">
+This paper explores an important problem in privacy-preserving machine
+learning under local differential privacy. The authors propose a novel
+approach that leverages feature and label transformations to improve
+utility while preserving privacy guarantees. The work is comprehensive
+and the experimental evaluation is thorough.
+
+Strengths:
+- Clear motivation and well-written presentation.
+- Solid theoretical analysis.
+- Extensive experiments across multiple datasets.
+
+Weaknesses:
+- Limited comparison to recent baselines.
+- The choice of epsilon values could be better justified.
+
+Overall, this is a strong contribution that I recommend for acceptance.
+  </text>
+  <score>2</score>
+</field>
+<field id="779369" name="Reviewer's confidence">
+  <score>4</score>
+</field>
+<field id="779370" name="Confidential remarks for the program committee">
+  <text optional="optional">
+  </text>
+</field>
+<reviewer>
+  <first_name>  </first_name>
+  <last_name>  </last_name>
+  <email>  </email>
+</reviewer>
+</review>

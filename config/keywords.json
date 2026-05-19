@@ -1,0 +1,103 @@
+{
+  "_comment": "Edit this file to tune detector sensitivity. No code changes needed. Phrases are matched case-insensitively. After editing, re-run the scanner; no restart of anything else is required.",
+
+  "weights": {
+    "random_start": 5,
+    "ai_disclosure": 10,
+    "llm_vocab": 1,
+    "section_template": 2,
+    "em_dash_density": 3
+  },
+
+  "thresholds": {
+    "high": 8,
+    "medium": 3,
+    "low": 1
+  },
+
+  "em_dash_density_threshold": 0.01,
+  "section_template_min_headers": 3,
+
+  "ai_disclosure": [
+    "as an ai language model",
+    "as a language model",
+    "as an ai",
+    "i'm an ai",
+    "i am an ai",
+    "i cannot provide",
+    "i do not have the ability",
+    "as a large language model",
+    "i was trained",
+    "my training data",
+    "openai",
+    "chatgpt",
+    "gpt-4",
+    "gpt-3",
+    "claude",
+    "gemini"
+  ],
+
+  "llm_vocab": [
+    "delve into",
+    "delves into",
+    "delving into",
+    "underscores",
+    "underscore the importance",
+    "multifaceted",
+    "nuanced",
+    "intricate",
+    "in the realm of",
+    "in the landscape of",
+    "in today's",
+    "it is worth noting",
+    "it is important to note",
+    "noteworthy",
+    "compelling",
+    "robust framework",
+    "comprehensive analysis",
+    "comprehensive overview",
+    "meticulous",
+    "meticulously",
+    "moreover,",
+    "furthermore,",
+    "additionally,",
+    "in conclusion,",
+    "on the other hand,",
+    "however, it is",
+    "leverages",
+    "leveraging",
+    "leverage",
+    "novel approach",
+    "groundbreaking",
+    "pioneering",
+    "paradigm shift",
+    "cutting-edge",
+    "state-of-the-art",
+    "holistic",
+    "synergy",
+    "synergistic",
+    "pivotal",
+    "pivotal role",
+    "tapestry",
+    "vibrant"
+  ],
+
+  "random_start": {
+    "_comment": "Table 1 of Rao et al. 2025. Position 3 supports two-word phrases like 'focuses on'. Order matters: position 1 -> 2 -> 3 -> 4 -> 5.",
+    "pos1": ["this", "the"],
+    "pos2": ["paper", "study", "research", "manuscript", "article"],
+    "pos3": ["explores", "addresses", "examines", "focuses on", "investigates"],
+    "pos4": ["the", "an important", "a critical", "the key"],
+    "pos5": ["problem", "topic", "issue", "aspect", "area", "context"]
+  },
+
+  "section_headers": [
+    "^\\s*summary\\s*[:\\-]",
+    "^\\s*strengths?\\s*[:\\-]",
+    "^\\s*weakness(es)?\\s*[:\\-]",
+    "^\\s*pros\\s*[:\\-]",
+    "^\\s*cons\\s*[:\\-]",
+    "^\\s*overall\\s*[:\\-]",
+    "^\\s*recommendation\\s*[:\\-]"
+  ]
+}

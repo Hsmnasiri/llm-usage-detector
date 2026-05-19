@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<review id=":sample::004"
+        submission="904"
+        title="A Sample Submission on Side-Channel Attacks"
+        authors="(anonymous)"
+        pc_member="Test Reviewer">
+<field id="779368" name="Overall evaluation">
+  <text required="required">
+The threat model in Sect. 3.2 is inconsistent with the assumptions stated
+in the introduction. Specifically, line 142 says the adversary is passive,
+but Algorithm 1 step 4 requires the adversary to inject packets. Please
+reconcile.
+
+Equation (7) drops the variance term from Eq. (4) without explanation.
+Is this an approximation, or did I miss a derivation step? If the former,
+what is the error bound?
+
+Table 3 reports accuracy averaged over 5 seeds, but the appendix mentions
+10 seeds were used. Which is correct? Also, the gap between SGX-baseline
+and your scheme is within one standard deviation in three of five rows,
+which weakens the claim in the abstract.
+
+Minor: typo on p. 4 ("recieve"), Fig. 2 caption refers to a non-existent
+panel (c).
+  </text>
+  <score>0</score>
+</field>
+<field id="779369" name="Reviewer's confidence">
+  <score>4</score>
+</field>
+<field id="779370" name="Confidential remarks for the program committee">
+  <text optional="optional">
+I suspect overlap with the authors' prior workshop paper from 2023; the
+PC chairs may want to check.
+  </text>
+</field>
+<reviewer>
+  <first_name>  </first_name>
+  <last_name>  </last_name>
+  <email>  </email>
+</reviewer>
+</review>

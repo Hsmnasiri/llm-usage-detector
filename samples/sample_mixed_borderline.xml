@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<review id=":sample::005"
+        submission="905"
+        title="A Sample Submission on Graph Neural Networks"
+        authors="(anonymous)"
+        pc_member="Test Reviewer">
+<field id="779368" name="Overall evaluation">
+  <text required="required">
+This paper addresses an interesting problem in graph representation
+learning. The authors propose a new message-passing scheme that handles
+heterophilic graphs better than GCN baselines.
+
+The experiments on OGB-arxiv and Cora are convincing, but the Squirrel
+results in Table 4 look suspicious: the standard deviation (8.2) is
+larger than the gap to the next-best method (5.1). I would like the
+authors to report significance tests.
+
+Moreover, the ablation in Sect. 5.3 only varies one hyperparameter at a
+time, which is a comprehensive but somewhat limited evaluation strategy.
+
+Recommendation: weak accept.
+  </text>
+  <score>1</score>
+</field>
+<field id="779369" name="Reviewer's confidence">
+  <score>3</score>
+</field>
+<field id="779370" name="Confidential remarks for the program committee">
+  <text optional="optional">
+  </text>
+</field>
+<reviewer>
+  <first_name>  </first_name>
+  <last_name>  </last_name>
+  <email>  </email>
+</reviewer>
+</review>

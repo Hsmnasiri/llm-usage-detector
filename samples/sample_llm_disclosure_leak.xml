@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<review id=":sample::002"
+        submission="902"
+        title="A Sample Submission on Email Anti-Phishing"
+        authors="(anonymous)"
+        pc_member="Test Reviewer">
+<field id="779368" name="Overall evaluation">
+  <text required="required">
+As a large language model, I cannot definitively assess the novelty of
+this work, but based on the manuscript provided, the proposed signature
+scheme appears well-motivated. The document-oriented sessional approach
+is interesting, although the threat model could be clarified.
+
+I would recommend a weak accept pending further clarification of the
+deployment assumptions.
+  </text>
+  <score>1</score>
+</field>
+<field id="779369" name="Reviewer's confidence">
+  <score>3</score>
+</field>
+<field id="779370" name="Confidential remarks for the program committee">
+  <text optional="optional">
+  </text>
+</field>
+<reviewer>
+  <first_name>  </first_name>
+  <last_name>  </last_name>
+  <email>  </email>
+</reviewer>
+</review>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<review id=":sample::006"
+        submission="906"
+        title="A Sample Submission with Unfilled Form"
+        authors="(anonymous)"
+        pc_member="Test Reviewer">
+<field id="779368" name="Overall evaluation">
+  <text required="required">
+
+
+
+  </text>
+  <score>
+  </score>
+</field>
+<field id="779369" name="Reviewer's confidence">
+  <score>
+  </score>
+</field>
+<field id="779370" name="Confidential remarks for the program committee">
+  <text optional="optional">
+
+
+
+  </text>
+</field>
+<reviewer>
+  <first_name>  </first_name>
+  <last_name>  </last_name>
+  <email>  </email>
+</reviewer>
+</review>

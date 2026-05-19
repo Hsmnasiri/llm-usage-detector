@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+.DS_Store
+report.csv
+samples/report.csv
+tests/_tmp.zip
+
+# Local-only inputs: real reviews and reference paper are not committed.
+.claude/
+journal.pone.*.pdf
+review_*.xml
+!samples/sample_*.xml
